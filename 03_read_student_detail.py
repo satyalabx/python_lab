@@ -1,0 +1,8 @@
+a = input("enter a student name:")
+b = int(input("enter a roll number:"))
+c = input("enter a course:")
+d = int(input("enter a semester:"))
+print(a)
+print(b)
+print(c)
+print(d)
