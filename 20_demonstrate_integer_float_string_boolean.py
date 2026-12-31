@@ -1,0 +1,8 @@
+i = int(input("enter a number:"))
+r = float(input("enter a number:"))
+s = str(input("enter a string:"))
+b = bool(int(input("enter 0 or 1:")))
+print("int:",i)
+print("float:",r)
+print("string:",s)
+print("boolean:",b)
